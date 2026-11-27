@@ -55,10 +55,6 @@
 		2F11A329301C006D00C1C9F0 /* IOSurface.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F11A328301C006D00C1C9F0 /* IOSurface.framework */; };
 		2F11A32B301C007500C1C9F0 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F11A32A301C007500C1C9F0 /* IOKit.framework */; };
 		2F11A32C301C007700C1C9F0 /* libjailbreak.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		2F11A32E301C00FF00C1C9F0 /* momentarius.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F11A31D301BFDAE00C1C9F0 /* momentarius.framework */; };
-		2F11A32F301C00FF00C1C9F0 /* momentarius.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 2F11A31D301BFDAE00C1C9F0 /* momentarius.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		3165CFD53020A516002737DA /* Titan.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3165CFCF3020A516002737DA /* Titan.framework */; };
-		3165CFD63020A516002737DA /* Titan.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3165CFCF3020A516002737DA /* Titan.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3165CFEF3020A565002737DA /* ipc_port.c in Sources */ = {isa = PBXBuildFile; fileRef = 3165CFE83020A565002737DA /* ipc_port.c */; };
 		3165CFF03020A565002737DA /* IOGPUDevice.c in Sources */ = {isa = PBXBuildFile; fileRef = 3165CFE63020A565002737DA /* IOGPUDevice.c */; };
 		3165CFF13020A565002737DA /* gfx.m in Sources */ = {isa = PBXBuildFile; fileRef = 3165CFE03020A565002737DA /* gfx.m */; };
@@ -91,13 +87,11 @@
 		8C029F462B4DFD910071DE58 /* DOBootstrapper.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C029F452B4DFD910071DE58 /* DOBootstrapper.m */; };
 		8C029F4E2B4E1FF30071DE58 /* DOExploit.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C029F4D2B4E1FF30071DE58 /* DOExploit.m */; };
 		8C029F602B4E25350071DE58 /* DOEnvironmentManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C029F5F2B4E25350071DE58 /* DOEnvironmentManager.m */; };
-		8C029F632B4E2E140071DE58 /* DOJailbreaker.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C029F622B4E2E140071DE58 /* DOJailbreaker.m */; };
 		8C029F662B4E2E970071DE58 /* libcompression.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C029F652B4E2E7D0071DE58 /* libcompression.tbd */; };
 		8C029F682B4E31D50071DE58 /* libMobileGestalt.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C029F672B4E31D50071DE58 /* libMobileGestalt.tbd */; };
 		8C029F6B2B4E320E0071DE58 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C029F6A2B4E320E0071DE58 /* libz.tbd */; };
 		8C05B00F2B631532001A7CF3 /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD08422B4F6DD800A32B61 /* libjailbreak.dylib */; platformFilter = ios; };
 		8C05B0142B6315DB001A7CF3 /* badRecovery.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C05B0132B6315DB001A7CF3 /* badRecovery.m */; };
-		8C05B0152B631738001A7CF3 /* badRecovery.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8C05B0032B63152B001A7CF3 /* badRecovery.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8C05B0182B632925001A7CF3 /* badRecovery.s in Sources */ = {isa = PBXBuildFile; fileRef = 8C05B0172B632925001A7CF3 /* badRecovery.s */; };
 		8C05C59F2B75A1770097A931 /* bootstrap_1800.tar.zst in Resources */ = {isa = PBXBuildFile; fileRef = 8C05C59E2B759F8A0097A931 /* bootstrap_1800.tar.zst */; };
 		8C05C5A02B75A17A0097A931 /* bootstrap_1900.tar.zst in Resources */ = {isa = PBXBuildFile; fileRef = 8C05C59D2B759F8A0097A931 /* bootstrap_1900.tar.zst */; };
@@ -124,11 +118,7 @@
 		8C296BAE2BE05914007C2AD1 /* LICENSE_plooshinit.md in Resources */ = {isa = PBXBuildFile; fileRef = 8C296BAD2BE05914007C2AD1 /* LICENSE_plooshinit.md */; };
 		8C2B1FEA2B53238D009BA166 /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD08422B4F6DD800A32B61 /* libjailbreak.dylib */; platformFilter = ios; };
 		8C2B1FF02B5324DE009BA166 /* dmaFail.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C2B1FEF2B5324DE009BA166 /* dmaFail.h */; };
-		8C2B1FF42B53492B009BA166 /* dmaFail.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8C2B1FDF2B532374009BA166 /* dmaFail.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8C2B1FF52B534C2F009BA166 /* dmaFail.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C2B1FF12B53251E009BA166 /* dmaFail.c */; };
-		8C3B2DF4301BC05200C979A6 /* ClearSword.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2DEE301BC05200C979A6 /* ClearSword.framework */; };
-		8C3B2DF5301BC05200C979A6 /* ClearSword.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2DEE301BC05200C979A6 /* ClearSword.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		8C3B2DFE301BC18300C979A6 /* ClearSword.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2DEE301BC05200C979A6 /* ClearSword.framework */; };
 		8C3B2E04301BC1F400C979A6 /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; platformFilter = ios; };
 		8C46D7252B588973002899DB /* libzstd in Frameworks */ = {isa = PBXBuildFile; productRef = 8C46D7242B588973002899DB /* libzstd */; };
 		8C4ABEB62B52094100B43C9B /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD08422B4F6DD800A32B61 /* libjailbreak.dylib */; };
@@ -149,9 +139,7 @@
 		8C56D4CD2B7C118B001C03D3 /* LICENSE_kfd.md in Resources */ = {isa = PBXBuildFile; fileRef = 8C56D4CC2B7C118B001C03D3 /* LICENSE_kfd.md */; };
 		8C58E5592B7EAF8000E3ADAA /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C58E5582B7EAF8000E3ADAA /* CoreServices.framework */; };
 		8C5FA8D72BDD36B6008C246F /* weightBufs.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C5FA8D62BDD36B6008C246F /* weightBufs.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8C5FA8DB2BDD36B6008C246F /* weightBufs.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5FA8D42BDD36B6008C246F /* weightBufs.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8C5FA8E72BDD36BF008C246F /* multicast_bytecopy.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C5FA8E62BDD36BF008C246F /* multicast_bytecopy.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8C5FA8EB2BDD36BF008C246F /* multicast_bytecopy.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8C5FA8E42BDD36BF008C246F /* multicast_bytecopy.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8C5FA8F22BDD439A008C246F /* weightBufs.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C5FA8F12BDD439A008C246F /* weightBufs.m */; };
 		8C5FA8F62BDD4480008C246F /* multicast_bytecopy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C5FA8F32BDD43A9008C246F /* multicast_bytecopy.m */; };
 		8C5FA91A2BDD47D5008C246F /* iokit.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C5FA8F82BDD47D4008C246F /* iokit.h */; };
@@ -235,7 +223,6 @@
 		8CCD2FC42B77AAA000F9C5DA /* basebin-link.deb in Resources */ = {isa = PBXBuildFile; fileRef = 8CCD2FC32B77AA9200F9C5DA /* basebin-link.deb */; };
 		8CCD8A882B6F16D0004B72B0 /* libroot.deb in Resources */ = {isa = PBXBuildFile; fileRef = 8CCD8A832B6F165A004B72B0 /* libroot.deb */; };
 		8CDD07AA2B4F619000A32B61 /* kfd.h in Headers */ = {isa = PBXBuildFile; fileRef = 8CDD07A92B4F619000A32B61 /* kfd.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8CDD07AF2B4F619000A32B61 /* kfd.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD07A72B4F619000A32B61 /* kfd.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8CDD08342B4F63E100A32B61 /* kfd.m in Sources */ = {isa = PBXBuildFile; fileRef = 8CDD07B32B4F639100A32B61 /* kfd.m */; };
 		8CDD08362B4F682000A32B61 /* IOSurface.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD08352B4F682000A32B61 /* IOSurface.framework */; };
 		8CDD08382B4F682500A32B61 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CDD08372B4F682500A32B61 /* IOKit.framework */; };
@@ -251,81 +238,9 @@
 		8CF3E8602F72D51500931CA8 /* DarkSword.h in Headers */ = {isa = PBXBuildFile; fileRef = 8CF3E85E2F72D51200931CA8 /* DarkSword.h */; };
 		8CF3E8652F72D57500931CA8 /* DarkSword.h in Headers */ = {isa = PBXBuildFile; fileRef = 8CF3E85E2F72D51200931CA8 /* DarkSword.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		8CF3E8662F72D57800931CA8 /* DarkSword.m in Sources */ = {isa = PBXBuildFile; fileRef = 8CF3E85B2F72D50200931CA8 /* DarkSword.m */; };
-		8CF3E8672F72DD9400931CA8 /* DarkSword.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8CF3E8582F72D45800931CA8 /* DarkSword.framework */; };
-		8CF3E8682F72DD9400931CA8 /* DarkSword.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8CF3E8582F72D45800931CA8 /* DarkSword.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		2F11A330301C00FF00C1C9F0 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 2F11A313301BFDAE00C1C9F0;
-			remoteInfo = momentarius;
-		};
-		3165CFD33020A516002737DA /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 3165CFCE3020A516002737DA;
-			remoteInfo = Titan;
-		};
-		8C05B0072B63152B001A7CF3 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C05B0022B63152B001A7CF3;
-			remoteInfo = badRecovery;
-		};
-		8C2B1FE32B532374009BA166 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C2B1FDE2B532374009BA166;
-			remoteInfo = dmaFail;
-		};
-		8C3B2DF2301BC05200C979A6 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C3B2DED301BC05200C979A6;
-			remoteInfo = ClearSword;
-		};
-		8C3B2DFF301BC18300C979A6 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C3B2DED301BC05200C979A6;
-			remoteInfo = ClearSword;
-		};
-		8C5FA8D82BDD36B6008C246F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C5FA8D32BDD36B6008C246F;
-			remoteInfo = weightBufs;
-		};
-		8C5FA8E82BDD36BF008C246F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8C5FA8E32BDD36BF008C246F;
-			remoteInfo = multicast_bytecopy;
-		};
-		8CDD07AB2B4F619000A32B61 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8CDD07A62B4F619000A32B61;
-			remoteInfo = kfd;
-		};
-		8CF3E8692F72DD9400931CA8 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8C71980D2ABF0E82003C6658 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8CF3E8362F72D45800931CA8;
-			remoteInfo = DarkSword;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -362,25 +277,6 @@
 				8CDD08482B4F6DF100A32B61 /* libxpf.dylib in Embed Libraries */,
 			);
 			name = "Embed Libraries";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8CDD07AE2B4F619000A32B61 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				8CF3E8682F72DD9400931CA8 /* DarkSword.framework in Embed Frameworks */,
-				8C3B2DF5301BC05200C979A6 /* ClearSword.framework in Embed Frameworks */,
-				8C5FA8DB2BDD36B6008C246F /* weightBufs.framework in Embed Frameworks */,
-				8CDD07AF2B4F619000A32B61 /* kfd.framework in Embed Frameworks */,
-				8C2B1FF42B53492B009BA166 /* dmaFail.framework in Embed Frameworks */,
-				2F11A32F301C00FF00C1C9F0 /* momentarius.framework in Embed Frameworks */,
-				8C5FA8EB2BDD36BF008C246F /* multicast_bytecopy.framework in Embed Frameworks */,
-				3165CFD63020A516002737DA /* Titan.framework in Embed Frameworks */,
-				8C05B0152B631738001A7CF3 /* badRecovery.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
@@ -530,8 +426,6 @@
 		8C029F4D2B4E1FF30071DE58 /* DOExploit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DOExploit.m; sourceTree = "<group>"; };
 		8C029F5E2B4E25350071DE58 /* DOEnvironmentManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DOEnvironmentManager.h; sourceTree = "<group>"; };
 		8C029F5F2B4E25350071DE58 /* DOEnvironmentManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DOEnvironmentManager.m; sourceTree = "<group>"; };
-		8C029F612B4E2E140071DE58 /* DOJailbreaker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DOJailbreaker.h; sourceTree = "<group>"; };
-		8C029F622B4E2E140071DE58 /* DOJailbreaker.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DOJailbreaker.m; sourceTree = "<group>"; };
 		8C029F652B4E2E7D0071DE58 /* libcompression.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcompression.tbd; path = usr/lib/libcompression.tbd; sourceTree = SDKROOT; };
 		8C029F672B4E31D50071DE58 /* libMobileGestalt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMobileGestalt.tbd; path = usr/lib/libMobileGestalt.tbd; sourceTree = SDKROOT; };
 		8C029F6A2B4E320E0071DE58 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
@@ -812,19 +706,14 @@
 				8C029F6B2B4E320E0071DE58 /* libz.tbd in Frameworks */,
 				8CDD08472B4F6DD800A32B61 /* libxpf.dylib in Frameworks */,
 				8CDD08462B4F6DD800A32B61 /* libchoma.dylib in Frameworks */,
-				3165CFD53020A516002737DA /* Titan.framework in Frameworks */,
 				8CC139832B53E05300230143 /* IOKit.framework in Frameworks */,
 				8C029F682B4E31D50071DE58 /* libMobileGestalt.tbd in Frameworks */,
-				2F11A32E301C00FF00C1C9F0 /* momentarius.framework in Frameworks */,
 				8C46D7252B588973002899DB /* libzstd in Frameworks */,
-				8C3B2DFE301BC18300C979A6 /* ClearSword.framework in Frameworks */,
 				8CDD08412B4F6D8700A32B61 /* libgrabkernel2.a in Frameworks */,
 				51F19D052BBF456200896361 /* libpartial.a in Frameworks */,
-				8C3B2DF4301BC05200C979A6 /* ClearSword.framework in Frameworks */,
 				042479E52B66B0DD0082581B /* Preferences.framework in Frameworks */,
 				8C029F662B4E2E970071DE58 /* libcompression.tbd in Frameworks */,
 				8C58E5592B7EAF8000E3ADAA /* CoreServices.framework in Frameworks */,
-				8CF3E8672F72DD9400931CA8 /* DarkSword.framework in Frameworks */,
 				8C4ABEB62B52094100B43C9B /* libjailbreak.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1075,8 +964,6 @@
 				8C029F452B4DFD910071DE58 /* DOBootstrapper.m */,
 				8614E355301AB63E00B1B88C /* DOBootstrapper+zstd.h */,
 				8614E356301AB63E00B1B88C /* DOBootstrapper+zstd.m */,
-				8C029F612B4E2E140071DE58 /* DOJailbreaker.h */,
-				8C029F622B4E2E140071DE58 /* DOJailbreaker.m */,
 				8C029F4C2B4E1FF30071DE58 /* DOExploit.h */,
 				8C029F4D2B4E1FF30071DE58 /* DOExploit.m */,
 				8C029F412B4DFD5D0071DE58 /* DOExploitManager.h */,
@@ -1331,15 +1218,6 @@
 			isa = PBXGroup;
 			children = (
 				8C7198152ABF0E82003C6658 /* Dopamine.app */,
-				8CDD07A72B4F619000A32B61 /* kfd.framework */,
-				8C2B1FDF2B532374009BA166 /* dmaFail.framework */,
-				8C05B0032B63152B001A7CF3 /* badRecovery.framework */,
-				8C5FA8D42BDD36B6008C246F /* weightBufs.framework */,
-				8C5FA8E42BDD36BF008C246F /* multicast_bytecopy.framework */,
-				8CF3E8582F72D45800931CA8 /* DarkSword.framework */,
-				8C3B2DEE301BC05200C979A6 /* ClearSword.framework */,
-				2F11A31D301BFDAE00C1C9F0 /* momentarius.framework */,
-				3165CFCF3020A516002737DA /* Titan.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -1351,7 +1229,6 @@
 				8C46D71D2B588857002899DB /* Headers */,
 				8C7198332ABF133D003C6658 /* App Delegates */,
 				8C9E46262ACA1C5800B5456A /* Extensions */,
-				8C7198322ABF130A003C6658 /* Exploits */,
 				8C029F402B4DFCFE0071DE58 /* Jailbreak */,
 				042479672B66916B0082581B /* UI */,
 				8C7198242ABF0E84003C6658 /* Assets.xcassets */,
@@ -1361,22 +1238,6 @@
 				04DD0B5B2B7D19E60055DE4F /* Localizable.strings */,
 			);
 			path = Dopamine;
-			sourceTree = "<group>";
-		};
-		8C7198322ABF130A003C6658 /* Exploits */ = {
-			isa = PBXGroup;
-			children = (
-				3165CFDC3020A547002737DA /* Titan */,
-				2F11A320301BFE5200C1C9F0 /* momentarius */,
-				8CF3E8352F72D44700931CA8 /* DarkSword */,
-				8C05AFFD2B631443001A7CF3 /* badRecovery */,
-				8CDD07A82B4F619000A32B61 /* kfd */,
-				8C2B1FEE2B5324DE009BA166 /* dmaFail */,
-				8C5FA8D52BDD36B6008C246F /* weightBufs */,
-				8C5FA8E52BDD36BF008C246F /* multicast_bytecopy */,
-				8C3B2DEF301BC05200C979A6 /* ClearSword */,
-			);
-			path = Exploits;
 			sourceTree = "<group>";
 		};
 		8C7198332ABF133D003C6658 /* App Delegates */ = {
@@ -1758,21 +1619,10 @@
 				8C7198122ABF0E82003C6658 /* Frameworks */,
 				8C7198132ABF0E82003C6658 /* Resources */,
 				8C029F5C2B4E21F50071DE58 /* Embed Libraries */,
-				8CDD07AE2B4F619000A32B61 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				8CDD07AC2B4F619000A32B61 /* PBXTargetDependency */,
-				8C2B1FE42B532374009BA166 /* PBXTargetDependency */,
-				8C05B0082B63152B001A7CF3 /* PBXTargetDependency */,
-				8C5FA8D92BDD36B6008C246F /* PBXTargetDependency */,
-				8C5FA8E92BDD36BF008C246F /* PBXTargetDependency */,
-				8CF3E86A2F72DD9400931CA8 /* PBXTargetDependency */,
-				8C3B2DF3301BC05200C979A6 /* PBXTargetDependency */,
-				8C3B2E00301BC18300C979A6 /* PBXTargetDependency */,
-				2F11A331301C00FF00C1C9F0 /* PBXTargetDependency */,
-				3165CFD43020A516002737DA /* PBXTargetDependency */,
 			);
 			name = Dopamine;
 			packageProductDependencies = (
@@ -1901,15 +1751,6 @@
 			projectRoot = "";
 			targets = (
 				8C7198142ABF0E82003C6658 /* Dopamine */,
-				8CDD07A62B4F619000A32B61 /* kfd */,
-				8C2B1FDE2B532374009BA166 /* dmaFail */,
-				8C05B0022B63152B001A7CF3 /* badRecovery */,
-				8C5FA8D32BDD36B6008C246F /* weightBufs */,
-				8C5FA8E32BDD36BF008C246F /* multicast_bytecopy */,
-				8CF3E8362F72D45800931CA8 /* DarkSword */,
-				8C3B2DED301BC05200C979A6 /* ClearSword */,
-				2F11A313301BFDAE00C1C9F0 /* momentarius */,
-				3165CFCE3020A516002737DA /* Titan */,
 			);
 		};
 /* End PBXProject section */
@@ -2296,7 +2137,6 @@
 				042479AE2B66916B0082581B /* DOUIManager.m in Sources */,
 				8C71981A2ABF0E82003C6658 /* DOAppDelegate.m in Sources */,
 				042479B72B66916B0082581B /* DOActionMenuView.m in Sources */,
-				8C029F632B4E2E140071DE58 /* DOJailbreaker.m in Sources */,
 				040622AA2B77FE8E00393AAD /* DOPkgManagerPickerViewController.m in Sources */,
 				042479A82B66916B0082581B /* DOPSListController.m in Sources */,
 				042479B12B66916B0082581B /* DODoubleHelixIndicator.m in Sources */,
@@ -2347,56 +2187,6 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		2F11A331301C00FF00C1C9F0 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 2F11A313301BFDAE00C1C9F0 /* momentarius */;
-			targetProxy = 2F11A330301C00FF00C1C9F0 /* PBXContainerItemProxy */;
-		};
-		3165CFD43020A516002737DA /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 3165CFCE3020A516002737DA /* Titan */;
-			targetProxy = 3165CFD33020A516002737DA /* PBXContainerItemProxy */;
-		};
-		8C05B0082B63152B001A7CF3 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C05B0022B63152B001A7CF3 /* badRecovery */;
-			targetProxy = 8C05B0072B63152B001A7CF3 /* PBXContainerItemProxy */;
-		};
-		8C2B1FE42B532374009BA166 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C2B1FDE2B532374009BA166 /* dmaFail */;
-			targetProxy = 8C2B1FE32B532374009BA166 /* PBXContainerItemProxy */;
-		};
-		8C3B2DF3301BC05200C979A6 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C3B2DED301BC05200C979A6 /* ClearSword */;
-			targetProxy = 8C3B2DF2301BC05200C979A6 /* PBXContainerItemProxy */;
-		};
-		8C3B2E00301BC18300C979A6 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C3B2DED301BC05200C979A6 /* ClearSword */;
-			targetProxy = 8C3B2DFF301BC18300C979A6 /* PBXContainerItemProxy */;
-		};
-		8C5FA8D92BDD36B6008C246F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C5FA8D32BDD36B6008C246F /* weightBufs */;
-			targetProxy = 8C5FA8D82BDD36B6008C246F /* PBXContainerItemProxy */;
-		};
-		8C5FA8E92BDD36BF008C246F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8C5FA8E32BDD36BF008C246F /* multicast_bytecopy */;
-			targetProxy = 8C5FA8E82BDD36BF008C246F /* PBXContainerItemProxy */;
-		};
-		8CDD07AC2B4F619000A32B61 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8CDD07A62B4F619000A32B61 /* kfd */;
-			targetProxy = 8CDD07AB2B4F619000A32B61 /* PBXContainerItemProxy */;
-		};
-		8CF3E86A2F72DD9400931CA8 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8CF3E8362F72D45800931CA8 /* DarkSword */;
-			targetProxy = 8CF3E8692F72DD9400931CA8 /* PBXContainerItemProxy */;
-		};
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
