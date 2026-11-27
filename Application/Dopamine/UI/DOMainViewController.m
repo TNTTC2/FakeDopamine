@@ -8,16 +8,13 @@
 #import "DOMainViewController.h"
 #import "DOUIManager.h"
 #import "DOEnvironmentManager.h"
-#import "DOJailbreaker.h"
 #import "DOGlobalAppearance.h"
 #import "DOActionMenuButton.h"
 #import "DOUpdateViewController.h"
-#import "DOLogCrashViewController.h"
-#import <pthread.h>
-#import <sys/sysctl.h>
-#import <libjailbreak/libjailbreak.h>
 
 @interface DOMainViewController ()
+
+- (void)simulateJailbreak;
 
 @property DOJailbreakButton *jailbreakBtn;
 @property NSArray<NSLayoutConstraint *> *jailbreakButtonConstraints;
@@ -143,7 +140,7 @@
             self.updateButton.alpha = 0;
         } completion:nil];
         
-        [self startJailbreak];
+        [self simulateJailbreak];
         
     }]];
     self.jailbreakBtn.enabled = !isJailbroken && isSupported;
@@ -194,87 +191,6 @@
 {
     [super viewWillAppear:animated];
     [self.jailbreakBtn.button setTitle:[self jailbreakButtonTitle] forState:UIControlStateNormal];
-}
-
-- (void)startJailbreak
-{
-    DOJailbreaker *jailbreaker = [[DOJailbreaker alloc] init];
-
-    [[DOUIManager sharedInstance] startLogCapture];
-    
-    dispatch_async(dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_HIGH, 0), ^{
-        if ([jailbreaker contiguousMappingWorkaroundNeeded]) {
-            
-            cpu_subtype_t cpuFamily = 0;
-            size_t cpuFamilySize = sizeof(cpuFamily);
-            sysctlbyname("hw.cpufamily", &cpuFamily, &cpuFamilySize, NULL, 0);
-            NSString *workaroundMessage = DOLocalizedString(@"Respring_Required_Message");
-            if (cpuFamily == CPUFAMILY_ARM_TYPHOON) {
-                workaroundMessage = [workaroundMessage stringByAppendingString:[NSString stringWithFormat:@"\n\n%@", DOLocalizedString(@"Respring_Required_Notice_A8")]];
-            }
-
-            UIAlertController *contiguousMappingWorkaroundAlertController = [UIAlertController alertControllerWithTitle:DOLocalizedString(@"Respring_Required") message:workaroundMessage preferredStyle:UIAlertControllerStyleAlert];
-            
-            UIAlertAction *cancelAction = [UIAlertAction actionWithTitle:DOLocalizedString(@"Respring_Cancel") style:UIAlertActionStyleCancel handler:^(UIAlertAction * _Nonnull action) {
-                exit(0);
-            }];
-            
-            UIAlertAction *workaroundAction = [UIAlertAction actionWithTitle:DOLocalizedString(@"Apply_Workaround") style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
-                [jailbreaker applyContiguousMappingWorkaround];
-            }];
-            
-            [contiguousMappingWorkaroundAlertController addAction:cancelAction];
-            [contiguousMappingWorkaroundAlertController addAction:workaroundAction];
-            contiguousMappingWorkaroundAlertController.preferredAction = workaroundAction;
-
-            dispatch_async(dispatch_get_main_queue(), ^{
-                [self presentViewController:contiguousMappingWorkaroundAlertController animated:YES completion:nil];
-            });
-            return;
-        }
-
-        //We need to get the preconfig mutex to start the jailbreak (self.jailbreakBtn.canStartJailbreak)
-        [self.jailbreakBtn lockMutex];
-        dispatch_async(dispatch_get_main_queue(), ^{
-            self.hideHomeIndicator = YES;
-        });
-
-        NSError *error;
-        BOOL didRemove = NO;
-        BOOL showLogs = YES;
-        [jailbreaker runWithError:&error didRemoveJailbreak:&didRemove showLogs:&showLogs];
-        dispatch_async(dispatch_get_main_queue(), ^{
-            if (error && showLogs) {
-                [[DOUIManager sharedInstance] sendLog:[NSString stringWithFormat:@"Jailbreak failed with error: %@", error] debug:NO];
-                [self.navigationController pushViewController:[[DOLogCrashViewController alloc] initWithTitle:[error localizedDescription]] animated:YES];
-            }
-            else if (error && !showLogs) {
-                // Used when there is an error that is explainable in such detail that additional logs are not needed
-                UIAlertController *alertController = [UIAlertController alertControllerWithTitle:DOLocalizedString(@"Log_Error") message:[error localizedDescription] preferredStyle:UIAlertControllerStyleAlert];
-                UIAlertAction *rebootAction = [UIAlertAction actionWithTitle:DOLocalizedString(@"Button_Reboot") style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
-                    exec_cmd_trusted(JBROOT_PATH("/sbin/reboot"), NULL);
-                }];
-                [alertController addAction:rebootAction];
-                [self presentViewController:alertController animated:YES completion:nil];
-            }
-            else if (didRemove) {
-                UIAlertController *alertController = [UIAlertController alertControllerWithTitle:DOLocalizedString(@"Removed_Jailbreak_Alert_Title") message:DOLocalizedString(@"Removed_Jailbreak_Alert_Message") preferredStyle:UIAlertControllerStyleAlert];
-                UIAlertAction *rebootAction = [UIAlertAction actionWithTitle:DOLocalizedString(@"Button_Close") style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
-                    exit(0);
-                }];
-                [alertController addAction:rebootAction];
-                [self presentViewController:alertController animated:YES completion:nil];
-            }
-            else {
-                // No errors
-                [[DOUIManager sharedInstance] completeJailbreak];
-                [self fadeToBlack: ^{
-                    [jailbreaker finalize];
-                }];
-            }
-        });
-        [self.jailbreakBtn unlockMutex];
-    });
 }
 
 -(void)setupUpdateAvailable:(BOOL)environmentUpdate
